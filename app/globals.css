@@ -1,0 +1,27 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --clay: #F5EDE3;
+  --cream: #FAF7F2;
+  --ink: #1A1714;
+  --muted: #6B6560;
+  --accent: #C45B2A;
+  --accent2: #2A6B8A;
+  --gold: #E8A838;
+  --white: #FFFFFF;
+  --card-r: 16px;
+  --trans: 0.2s ease;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+}
